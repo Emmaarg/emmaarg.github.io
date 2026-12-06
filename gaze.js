@@ -10,7 +10,7 @@ function setUpGaze(stage){
     const x=(event.clientX-rect.left)/rect.width;
     const y=(event.clientY-rect.top)/rect.height;
     if(x<0||x>1||y<0||y>1){reset();return;}
-    const dx=(x-.47)*rect.width,dy=(y-.34)*rect.height;
+    const dx=(x-.476)*rect.width,dy=(y-.413)*rect.height;
     const divisor=Math.max(48,Math.hypot(dx,dy));
     const limit=Math.min(3,rect.width*.0065);
     const value="translate("+((dx/divisor)*limit).toFixed(2)+"px, "+((dy/divisor)*limit).toFixed(2)+"px)";
